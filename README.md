@@ -31,6 +31,10 @@ Angular (standalone, signals) · TypeScript · RxJS · Java · Spring Boot · Ap
 
 Building out Spring Boot (security, messaging) and Spark (streaming, Delta Lake) projects.
 
+## Certifications
+
+Udemy: Angular (Complete Guide), Microservices architecture & patterns, Scalable microservices, Modern Java 8, Relational database design. [Details and verify links](PORTFOLIO.md#certifications).
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/bitlashivani/)

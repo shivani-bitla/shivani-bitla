@@ -13,7 +13,8 @@ Full-stack developer in Hyderabad, India (open to relocation and remote). This p
 7. [Angular mini apps: photo to PDF](#6-angular-mini-apps-photo-to-pdf)
 8. [Signal-based forms](#7-signal-based-forms)
 9. [Google Form + Analytics on a custom domain](#8-google-form--analytics-on-a-custom-domain)
-10. [Skills matrix](#skills-matrix)
+10. [Certifications](#certifications)
+11. [Skills matrix](#skills-matrix)
 
 ---
 
@@ -160,6 +161,20 @@ Practice with Angular 21's signal-based forms using a typed animal dataset. The 
 **Repo:** [google-form-and-google-analytics-custom-domain](https://github.com/shivani-bitla/google-form-and-google-analytics-custom-domain)
 
 A static survey page that embeds a Google Form, tracks visits with Google Analytics 4, and deploys to GitHub Pages on a custom domain through a GitHub Actions workflow.
+
+---
+
+## Certifications
+
+Udemy courses completed alongside work.
+
+| Course | Instructor | Completed | |
+|---|---|---|---|
+| Complete Angular 11 Ultimate Guide | Harsha Vardhan | Oct 2023 | [verify](https://ude.my/UC-39b71cba-9ae3-41fc-8986-8a549231855c) |
+| Microservices: Designing Highly Scalable Systems | Sean Campbell | Oct 2023 | [verify](https://ude.my/UC-b2bc8edf-2e0b-4c5d-ac75-4023dfa3f055) |
+| Design Microservices Architecture with Patterns & Principles | Mehmet Ozkaya | Oct 2023 | [verify](https://ude.my/UC-f4a94b96-5ad0-416d-a8f2-5fbded680efd) |
+| Modern Java (Learn Java 8 features) | Pragmatic Code School | Sep 2022 | [verify](https://ude.my/UC-d2e4c6fe-b641-449f-95d4-56a75d10553e) |
+| Relational Database Design | Ben Brumm | Jun 2022 | [verify](https://ude.my/UC-4f2d6204-bd07-4e20-adac-efd1a65e8668) |
 
 ---
 
