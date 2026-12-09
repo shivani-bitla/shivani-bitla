@@ -40,12 +40,12 @@ Client work for Google teams, mostly Angular frontends backed by Spring Boot and
 - Sentry and browser logging for faster frontend issue resolution.
 - Agile delivery with product managers; mentored junior developers on code and documentation.
 
-### Startup operations, MK Design Studios, Hyderabad
+### Operations and technical consulting, MK Design Studios, Hyderabad
 
-A non-technical role at an early-stage design startup, covering whatever the business needed.
+A management role at an early-stage design startup.
 - Ran the company's LinkedIn presence end to end.
 - Managed the company website and its web interface.
-- Handled day-to-day operations typical of a small startup.
+- Made the major decisions on technical consulting and on management at the company's early stage.
 
 ---
 
