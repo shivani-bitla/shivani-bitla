@@ -9,7 +9,7 @@ Full-stack developer in **Hyderabad, India** with 3+ years building real-time, d
   - Built an Ads Disapproval Tracker that cut manual ad review time by 80%.
   - Replaced spreadsheet formulas with Apps Script, taking a data job from 4 minutes to 28 seconds.
   - Refactored Angular mini-apps into enterprise apps; added Google/GitHub OAuth and Chart.js KPI dashboards.
-- **MK Design Studios** (Software Developer): transaction-monitoring tools, frontend performance work and internal documentation.
+- **MK Design Studios** (startup operations): ran the company's LinkedIn presence and managed its website.
 
 📍 Open to roles in Hyderabad, relocation anywhere, or fully remote.
 

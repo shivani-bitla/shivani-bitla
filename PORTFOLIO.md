@@ -40,11 +40,12 @@ Client work for Google teams, mostly Angular frontends backed by Spring Boot and
 - Sentry and browser logging for faster frontend issue resolution.
 - Agile delivery with product managers; mentored junior developers on code and documentation.
 
-### Software Developer, MK Design Studios, Hyderabad
+### Startup operations, MK Design Studios, Hyderabad
 
-- Built background tools to monitor business transactions, improving reporting accuracy.
-- Led experimental frontend work on performance and new stacks.
-- Wrote documentation for internal tools and client apps for clean handovers.
+A non-technical role at an early-stage design startup, covering whatever the business needed.
+- Ran the company's LinkedIn presence end to end.
+- Managed the company website and its web interface.
+- Handled day-to-day operations typical of a small startup.
 
 ---
 
