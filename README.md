@@ -19,6 +19,7 @@ Full-stack developer in **Hyderabad, India** with 3+ years building real-time, d
 
 - **[nx-angular-nest-starter](https://github.com/shivani-bitla/nx-angular-nest-starter)**: Nx monorepo with Angular, NestJS, Prisma and Postgres, deployed with Docker, Caddy and Cloudflare Tunnel.
 - **[75 Hard Tracker](https://github.com/shivani-bitla/75Hard-angular-basic)** ([live demo](https://75-hard-angular-basic.vercel.app)): habit-challenge tracker with Firebase Auth, Firestore and a friends feed.
+- **[keys-music](https://github.com/shivani-bitla/keys-music)**: React + TypeScript player that turns a Google Drive folder into an audio/video queue, with a logarithmic speed slider and hold-to-scrub step controls built to feel smooth.
 - **[spring-boot-implementations](https://github.com/shivani-bitla/spring-boot-implementations)**: Spring Boot 4 / Java 21 projects, starting with a tested REST CRUD API; JWT auth, Postgres and Kafka next.
 - **[spark-implementations](https://github.com/shivani-bitla/spark-implementations)**: PySpark batch jobs with window functions, Parquet output and unit tests; streaming and Delta Lake next.
 - **[google-auth-login](https://github.com/shivani-bitla/google-auth-login)**: clean reference for Google sign-in with AngularFire.

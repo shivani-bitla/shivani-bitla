@@ -7,14 +7,15 @@ Full-stack developer in Hyderabad, India (open to relocation and remote). This p
 1. [Professional experience](#professional-experience)
 2. [Nx Angular + NestJS + Prisma starter](#1-nx-angular--nestjs--prisma-starter)
 3. [75 Hard Tracker](#2-75-hard-tracker)
-4. [Spring Boot implementations](#3-spring-boot-implementations)
-5. [Spark implementations](#4-spark-implementations)
-6. [Google Auth Login](#5-google-auth-login)
-7. [Angular mini apps: photo to PDF](#6-angular-mini-apps-photo-to-pdf)
-8. [Signal-based forms](#7-signal-based-forms)
-9. [Google Form + Analytics on a custom domain](#8-google-form--analytics-on-a-custom-domain)
-10. [Certifications](#certifications)
-11. [Skills matrix](#skills-matrix)
+4. [Keys Music: Drive media queue player (React)](#3-keys-music-drive-media-queue-player-react)
+5. [Spring Boot implementations](#4-spring-boot-implementations)
+6. [Spark implementations](#5-spark-implementations)
+7. [Google Auth Login](#6-google-auth-login)
+8. [Angular mini apps: photo to PDF](#7-angular-mini-apps-photo-to-pdf)
+9. [Signal-based forms](#8-signal-based-forms)
+10. [Google Form + Analytics on a custom domain](#9-google-form--analytics-on-a-custom-domain)
+11. [Certifications](#certifications)
+12. [Skills matrix](#skills-matrix)
 
 ---
 
@@ -103,7 +104,31 @@ Production: Cloudflare Tunnel → Caddy :80 → web (static)
 
 ---
 
-## 3. Spring Boot implementations
+## 3. Keys Music: Drive media queue player (React)
+
+**Repo:** [keys-music](https://github.com/shivani-bitla/keys-music) · **Stack:** React 19, TypeScript, Vite, Vitest, Google Identity Services, Drive API v3, Service Worker
+
+**What it is.** Link a Google Drive folder and every audio and video file in it becomes a queue that plays in one player. The focus is interaction quality: custom controls built to feel smooth.
+
+**The custom controls.**
+- **Logarithmic speed slider**, 0.25x to 4x: `rate = 0.25 * 16^t`, so 1x sits in the centre and equal distances are equal ratios. Soft detents at common speeds, fine keyboard steps (about 9% per press), and a frame-rate independent glide in log space so speed changes never click.
+- **Step back / forward** (1/5/10/30 s): hold to scrub with x2/x4/x8 acceleration, frame stepping when paused. A seek scheduler keeps one seek in flight and always jumps to the latest target, so rapid steps stay smooth on streamed files and add up exactly.
+
+**Architecture.**
+- No backend. Google sign-in uses the GIS token model; the client ID lives in `.env.local`, never in the repo.
+- `<video>` can't send an auth header, and Drive rejects tokens in URLs, so a **service worker** adds the Bearer header and forwards the browser's `Range` header. Drive answers 206 and native streaming and seeking keep working.
+- A `PlayerController` class owns the media element and publishes snapshots to React through `useSyncExternalStore`; the playhead is drawn by an animation-frame loop writing transforms, outside React.
+- Queue as a pure reducer (repeat, shuffle that keeps the current track, reorder), Media Session for OS media keys, full keyboard and screen reader support.
+
+**Testing.** 63 Vitest + Testing Library tests (scale maths, ramp with a fake clock, seek scheduler with a fake media element, queue, Drive API with mocked fetch, slider and step button behaviour). The Drive streaming path was checked end to end in Chrome with Playwright, using a stubbed sign-in and routed Drive responses.
+
+**Trade-offs.** Listing a folder needs the restricted `drive.readonly` scope, which is fine in Testing mode but needs Google verification for a public launch; the Google Picker (`drive.file`) path is the planned alternative.
+
+**Docs.** Written design-first: [product, design, UX, accessibility, snippets and interview notes](https://github.com/shivani-bitla/keys-music/tree/main/docs).
+
+---
+
+## 4. Spring Boot implementations
 
 **Repo:** [spring-boot-implementations](https://github.com/shivani-bitla/spring-boot-implementations) · **Status:** active
 
@@ -118,7 +143,7 @@ Production: Cloudflare Tunnel → Caddy :80 → web (static)
 
 ---
 
-## 4. Spark implementations
+## 5. Spark implementations
 
 **Repo:** [spark-implementations](https://github.com/shivani-bitla/spark-implementations) · **Status:** active
 
@@ -134,7 +159,7 @@ Production: Cloudflare Tunnel → Caddy :80 → web (static)
 
 ---
 
-## 5. Google Auth Login
+## 6. Google Auth Login
 
 **Repo:** [google-auth-login](https://github.com/shivani-bitla/google-auth-login)
 
@@ -142,7 +167,7 @@ A minimal, readable reference for Google sign-in in a standalone Angular 20 app 
 
 ---
 
-## 6. Angular mini apps: photo to PDF
+## 7. Angular mini apps: photo to PDF
 
 **Repo:** [angular-mini-apps](https://github.com/shivani-bitla/angular-mini-apps)
 
@@ -150,7 +175,7 @@ Small single-purpose Angular 21 apps. The first converts an image to a PDF in th
 
 ---
 
-## 7. Signal-based forms
+## 8. Signal-based forms
 
 **Repo:** [advance-form-signals](https://github.com/shivani-bitla/advance-form-signals) · **Status:** in progress
 
@@ -158,7 +183,7 @@ Practice with Angular 21's signal-based forms using a typed animal dataset. The 
 
 ---
 
-## 8. Google Form + Analytics on a custom domain
+## 9. Google Form + Analytics on a custom domain
 
 **Repo:** [google-form-and-google-analytics-custom-domain](https://github.com/shivani-bitla/google-form-and-google-analytics-custom-domain)
 
@@ -184,12 +209,12 @@ Udemy courses completed alongside work.
 
 | Area | Tools | Where to see it |
 |---|---|---|
-| Frontend | Angular 20/21 (standalone, signals, guards), React, TypeScript, RxJS, SCSS/Less, Chart.js | 75 Hard Tracker, mini apps, signal forms; Cognizant (React internship training) |
+| Frontend | Angular 20/21 (standalone, signals, guards), React 19 (hooks, useSyncExternalStore), TypeScript, RxJS, SCSS/Less, Chart.js | 75 Hard Tracker, mini apps, signal forms; React: Keys Music |
 | Backend | Spring Boot 4, Spring Data JPA, NestJS 11, Prisma, REST design, validation | spring-boot-implementations, nx starter |
 | Data | Apache Spark (PySpark), window functions, Parquet, Google Apps Script, Ads API | spark-implementations; Cognizant |
 | Auth | Firebase Auth, Google/GitHub OAuth, route guards, RBAC | google-auth-login, 75 Hard; Cognizant |
 | Databases | PostgreSQL, Firestore, H2 | nx starter, 75 Hard, task-api |
 | DevOps | Docker Compose, Caddy, Cloudflare Tunnel, Vercel, GitHub Actions/Pages, GCP, Firebase Hosting | nx starter, 75 Hard, custom-domain site |
-| Testing | JUnit 5 + MockMvc, pytest, Vitest, Karma/Jasmine | task-api, sales-analytics, signal forms |
+| Testing | JUnit 5 + MockMvc, pytest, Vitest + Testing Library, Playwright, Karma/Jasmine | task-api, sales-analytics, Keys Music, signal forms |
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/bitlashivani/)
