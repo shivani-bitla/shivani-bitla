@@ -24,6 +24,8 @@ Full-stack developer in Hyderabad, India (open to relocation and remote). This p
 
 Client work for Google teams, mostly Angular frontends backed by Spring Boot and Google Cloud.
 
+**Internship training**: joined through Cognizant's internship program, with training focused on **React**.
+
 **Google Operations Center** (Sep 2023 – Apr 2024)
 - Refactored a set of Angular mini-apps into enterprise-grade applications, working around legacy limitations.
 - Replaced spreadsheet formulas with Google Apps Script, cutting a data-processing run from **4 minutes to 28 seconds**.
@@ -182,7 +184,7 @@ Udemy courses completed alongside work.
 
 | Area | Tools | Where to see it |
 |---|---|---|
-| Frontend | Angular 20/21 (standalone, signals, guards), TypeScript, RxJS, SCSS/Less, Chart.js | 75 Hard Tracker, mini apps, signal forms; Cognizant |
+| Frontend | Angular 20/21 (standalone, signals, guards), React, TypeScript, RxJS, SCSS/Less, Chart.js | 75 Hard Tracker, mini apps, signal forms; Cognizant (React internship training) |
 | Backend | Spring Boot 4, Spring Data JPA, NestJS 11, Prisma, REST design, validation | spring-boot-implementations, nx starter |
 | Data | Apache Spark (PySpark), window functions, Parquet, Google Apps Script, Ads API | spark-implementations; Cognizant |
 | Auth | Firebase Auth, Google/GitHub OAuth, route guards, RBAC | google-auth-login, 75 Hard; Cognizant |

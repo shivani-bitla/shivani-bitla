@@ -4,7 +4,7 @@ Full-stack developer in **Hyderabad, India** with 3+ years building real-time, d
 
 ## Experience highlights
 
-- **Cognizant** (Software Developer, 2021–2024): worked on Google Operations Center and Google Ads projects.
+- **Cognizant** (Software Developer, 2021–2024): started with React-focused internship training, then worked on Google Operations Center and Google Ads projects.
   - Scaled an internal project-management system from 1K to 100K users, automating workflows and permissions.
   - Built an Ads Disapproval Tracker that cut manual ad review time by 80%.
   - Replaced spreadsheet formulas with Apps Script, taking a data job from 4 minutes to 28 seconds.
@@ -25,7 +25,7 @@ Full-stack developer in **Hyderabad, India** with 3+ years building real-time, d
 
 ## Tech
 
-Angular (standalone, signals) · TypeScript · RxJS · Java · Spring Boot · Apache Spark (PySpark) · NestJS · Prisma · PostgreSQL · Firebase · Docker · Nx · Vercel · GitHub Actions
+Angular (standalone, signals) · React · TypeScript · RxJS · Java · Spring Boot · Apache Spark (PySpark) · NestJS · Prisma · PostgreSQL · Firebase · Docker · Nx · Vercel · GitHub Actions
 
 ## Currently
 
